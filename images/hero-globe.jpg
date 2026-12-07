@@ -1,1 +1,0 @@
-$(base64 -w 0 /workspace/artifacts/volora-exact/hero-globe.jpg | head -c 500)
